@@ -29,6 +29,8 @@ No tool deletes or changes anything in your account. The server can't touch API 
 
 ### Claude (claude.ai and Claude Desktop)
 
+SimpleCold is in the [Claude Connectors Directory](https://claude.ai/directory/connectors/simplecold-email-verification): open it and select **Connect**. Or add it yourself:
+
 1. **Settings → Connectors → Add custom connector.**
 2. Name it `SimpleCold`, URL `https://simplecold.com/api/v1/mcp`. Leave the OAuth client fields empty.
 3. Select **Connect**, sign in to SimpleCold and select **Allow**.
