@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "simplecold": {
+      "type": "http",
+      "url": "https://simplecold.com/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:simplecold-api-key}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "simplecold-api-key",
+      "type": "promptString",
+      "description": "SimpleCold API key (sc_live_… or sc_test_… for free sandbox results)",
+      "password": true
+    }
+  ]
+}
