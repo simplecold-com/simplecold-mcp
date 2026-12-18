@@ -1,5 +1,7 @@
 # SimpleCold MCP server: email verification for AI assistants
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-simplecold-com-simplecold-mcp-950e398b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-simplecold-com-simplecold-mcp-950e398b)
+
 Verify email addresses from Claude, ChatGPT, Cursor, VS Code and any other MCP client. Every result says whether the address is **deliverable, risky or undeliverable**, with a reason code and a plain-English reason ("Mailbox not found", "Accept-all domain", "Possible typo. Did you mean jane@gmail.com?").
 
 SimpleCold hosts the server, so you don't install or run anything. Point your assistant at this URL:
